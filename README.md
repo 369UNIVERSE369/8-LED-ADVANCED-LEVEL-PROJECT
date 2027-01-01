@@ -1,176 +1,239 @@
-# ◢ PROJECT UMINA
-## THE 8-LED ADVANCED ENGINEERING EXPERIMENTS
+# ⚡ 8-LED // ADVANCED ENGINEERING LAB
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,35:111B3D,70:34216D,100:00C9FF&text=PROJECT%20UMINA&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=ENGINEERING%20LIGHT%20INTO%20INTELLIGENCE&descSize=14&descAlignY=60&animation=fadeIn" width="100%" />
+  <img src="https://img.shields.io/badge/369UNIVERSE-ENGINEERING_LAB-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ARDUINO-UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/EXPERIMENTS-20-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ARCHITECTURE-05_LEVELS-0F766E?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <b>AN EXPERIMENTAL JOURNEY THROUGH EMBEDDED SYSTEMS, DIGITAL LOGIC & PROGRAMMABLE LIGHT.</b>
+  <b>20 EXPERIMENTS &nbsp; / &nbsp; 08 OUTPUTS &nbsp; / &nbsp; 05 LEVELS</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EXPERIMENTS-20-00E5FF?style=for-the-badge&labelColor=050816" />
-  <img src="https://img.shields.io/badge/LEVELS-05-9D4EDD?style=for-the-badge&labelColor=050816" />
-  <img src="https://img.shields.io/badge/CONTROLLER-ARDUINO_UNO-00C9A7?style=for-the-badge&logo=arduino&labelColor=050816" />
-  <img src="https://img.shields.io/badge/DOMAIN-EMBEDDED_SYSTEMS-FFB703?style=for-the-badge&labelColor=050816" />
+  <i>One microcontroller. Eight digital outputs. Twenty explorations of engineering logic.</i>
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00E5FF,50:8B5CF6,100:00E5FF" width="100%" />
-</p>
+<div align="center">
 
-# `01 // THE MISSION`
+## THE INTERSECTION OF CODE & ELECTRONICS
 
-### WHAT HAPPENS WHEN CODE MEETS ELECTRICITY?
+**A progressive exploration of embedded programming, digital control and visual pattern engineering.**
 
-A simple instruction becomes an electrical signal.
-
-An electrical signal becomes a physical response.
-
-And a sequence of responses becomes an engineered system.
-
-**PROJECT UMINA** is a progressive Arduino-based engineering project exploring how software logic can control electronic hardware to generate programmable visual behaviour.
-
-Built around an Arduino UNO and an eight-LED experimental platform, this project moves through twenty experiments organised into five progressive levels.
-
-From fundamental digital operations to complex visual sequences, each experiment develops a deeper understanding of embedded programming, electronics and system behaviour.
-
-This is not a collection of random blinking patterns.
-
-**It is an exploration of engineering through experimentation.**
+</div>
 
 ---
 
-# `02 // SYSTEM IDENTIFICATION`
+# 00 — PROJECT MANIFEST
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:080B18,100:172554&text=SYSTEM%20IDENTITY&fontSize=27&fontColor=00E5FF&fontAlignY=50" width="100%" />
-</p>
+```text
+PROJECT ID       : 8LED-AEL-001
+PROJECT NAME     : 8-LED ADVANCED ENGINEERING LAB
+PROJECT DOMAIN   : EMBEDDED SYSTEMS
+CONTROLLER       : ARDUINO UNO
+OUTPUT CHANNELS  : 08
+EXPERIMENTS      : 20
+DEVELOPMENT PHASE: 05 LEVELS
+LANGUAGE         : ARDUINO C/C++
+```
 
-| SYSTEM PARAMETER | CONFIGURATION |
+The 8-LED Advanced Engineering Lab is a structured hardware-software experimentation project designed to investigate how simple digital outputs can be transformed into increasingly sophisticated visual behaviours.
+
+At its core is an Arduino UNO controlling eight individual LED outputs.
+
+But the real subject of this project is not illumination.
+
+It is **logic, timing, coordination, sequencing and control.**
+
+Across twenty experiments, the project explores the evolution of a simple electronic output into a programmable visual system.
+
+---
+
+# 01 — THE ENGINEERING IDEA
+
+An LED turning ON is a basic electronic operation.
+
+Eight LEDs behaving in a precisely controlled sequence introduce an entirely different programming challenge.
+
+Every pattern requires decisions:
+
+- Which output should activate?
+- In what sequence should the outputs change?
+- How should timing influence the behaviour?
+- How can multiple outputs be coordinated?
+- How can one pattern transition into another?
+
+These questions form the foundation of this engineering exploration.
+
+The project approaches them progressively, using individual experiments to investigate different aspects of digital control.
+
+**The objective: move from understanding a digital pin to designing coordinated output behaviour.**
+
+---
+
+# 02 — SYSTEM ARCHITECTURE
+
+```text
+                 ┌───────────────────────┐
+                 │       ARDUINO UNO     │
+                 │                       │
+                 │   CONTROL LOGIC       │
+                 │   TIMING ENGINE       │
+                 │   SEQUENCE EXECUTION  │
+                 └───────────┬───────────┘
+                             │
+                     DIGITAL OUTPUTS
+                             │
+           ┌─────┬─────┬─────┼─────┬─────┐
+           │     │     │     │     │     │
+          LED1  LED2  LED3  LED4  LED5  LED6
+           │     │     │     │     │     │
+           └─────┴─────┴─────┴─────┴─────┘
+                             │
+                       LED7  LED8
+                             │
+                  VISUAL OUTPUT SYSTEM
+```
+
+### Hardware Configuration
+
+| Component | Function |
 |---|---|
-| Project | 8-LED Advanced Level Project |
-| Project Identity | PROJECT UMINA |
-| Controller | Arduino UNO |
-| Output Platform | 8-LED experimental system |
-| Programming | Arduino C/C++ |
-| Development Environment | Arduino IDE |
-| Architecture | Five progressive levels |
-| Experiments | 20 |
-| Primary Domain | Embedded Systems |
-| Secondary Domains | Digital Electronics, Visual Computing |
+| Arduino UNO | Main controller |
+| 8 LEDs | Digital visual outputs |
+| Resistors | Current limitation |
+| Breadboard | Circuit prototyping |
+| Jumper wires | Electrical connections |
+| USB cable | Programming and power |
+
+### Software Environment
+
+- Arduino IDE
+- Arduino C/C++
+- Digital I/O functions
+- Conditional logic
+- Iterative programming
+- Timing-based execution
 
 ---
 
-# `03 // THE FIVE ENGINEERING DOMAINS`
+# 03 — FIVE LEVELS. ONE ENGINEERING JOURNEY.
 
-<sub>FIVE STAGES. ONE PROGRESSIVE ENGINEERING ARCHITECTURE.</sub>
+The project is organised into five development levels.
 
-## ◈ LEVEL 01 — IGNITION
+Each level introduces a different dimension of programming and electronic behaviour.
 
-<badge color="success">FOUNDATION</badge>
+<details>
+<summary><b>LEVEL 01 — FOUNDATIONS / DIGITAL CONTROL</b></summary>
 
-**THE FIRST INTERACTION BETWEEN CODE AND HARDWARE.**
+**The first interaction between software and physical electronics.**
 
-The starting point of the engineering journey.
+This stage establishes the basic principles of Arduino output control.
 
-Explore the fundamentals of Arduino programming, digital output operations and LED control.
+Engineering focus:
 
-**Engineering focus**
-- Digital logic
-- Output states
-- Microcontroller fundamentals
-- Basic circuit integration
+- Digital HIGH and LOW
+- GPIO configuration
+- LED activation and deactivation
+- Fundamental output behaviour
 
-[ ACCESS LEVEL 01 →](Level-1/)
+**Mission:** Establish reliable control over physical outputs.
 
----
+</details>
 
-## ◈ LEVEL 02 — SEQUENCE
+<details>
+<summary><b>LEVEL 02 — PATTERN INTELLIGENCE / SEQUENCE GENERATION</b></summary>
 
-**WHEN INDIVIDUAL OUTPUTS BECOME PATTERNS.**
+**From individual output control to coordinated patterns.**
 
-Move from individual LED operations towards programmed sequences and coordinated visual behaviour.
+Experiments explore the relationship between iteration, timing and output sequences.
 
-**Engineering focus**
-- Sequential execution
-- Timing logic
-- Pattern generation
-- Multi-LED control
+Engineering focus:
 
-[ ACCESS LEVEL 02 →](Level-2/)
+- Alternate patterns
+- Filling animations
+- Centre-out movement
+- Randomised output behaviour
+- Binary counting
 
----
+**Mission:** Translate programming logic into organised visual sequences.
 
-## ◈ LEVEL 03 — MOTION
+</details>
 
-**PROGRAMMING MOVEMENT THROUGH LIGHT.**
+<details>
+<summary><b>LEVEL 03 — ADVANCED SEQUENCING / MULTI-OUTPUT COORDINATION</b></summary>
 
-Explore increasingly complex LED animations and coordinated sequences.
+**Increasing the complexity of digital output behaviour.**
 
-This stage investigates how output order and timing can create the visual impression of movement.
+This stage explores more involved sequences, directional movement and multi-stage patterns.
 
-**Engineering focus**
+Engineering focus:
+
 - Wave patterns
-- Scanning sequences
-- Adjacent-pair movement
-- Multi-stage displays
-- Bidirectional patterns
+- Adjacent pair movement
+- Dual-end sequencing
+- Multi-stage display
+- Four-way expansion
+- Triple-block movement
+- Cyber Pulse
 
-[ ACCESS LEVEL 03 →](Level-3/)
+**Mission:** Develop coordinated multi-output programming logic.
+
+</details>
+
+<details>
+<summary><b>LEVEL 04 — DYNAMIC SYSTEMS / ANIMATION LOGIC</b></summary>
+
+**Exploring motion through timed digital behaviour.**
+
+This stage focuses on dynamic patterns and changing output states.
+
+Engineering focus:
+
+- Bounce-like animation
+- Wave collision
+- Brightness variation
+
+**Mission:** Explore how timing and state transitions create dynamic visual effects.
+
+</details>
+
+<details>
+<summary><b>LEVEL 05 — SIGNATURE SYSTEMS / FINAL EXPERIMENTS</b></summary>
+
+**The final showcase of the experimentation platform.**
+
+The concluding level brings together pattern design and coordinated output control.
+
+Engineering focus:
+
+- SOS signal pattern
+- UMINA Plasma Particle Engine
+
+**Mission:** Apply accumulated programming concepts to signature visual experiments.
+
+</details>
 
 ---
 
-## ◈ LEVEL 04 — DYNAMICS
+# 04 — EXPERIMENT REGISTRY
 
-**EXPLORING MOTION-INSPIRED VISUAL BEHAVIOUR.**
-
-Investigate more expressive LED behaviours through programmed sequences, transitions and changing output states.
-
-**Engineering focus**
-- Motion-inspired sequences
-- Wave interaction concepts
-- Dynamic illumination
-- Timing and transitions
-
-[ ACCESS LEVEL 04 →](Level-4/)
-
----
-
-## ◈ LEVEL 05 — THE FINAL FRONTIER
-
-**FROM VISUAL SIGNALS TO CREATIVE SYSTEMS.**
-
-The concluding stage brings together visual communication and programmable illumination.
-
-**Final experiments**
-- 019 — SOS Emergency Signal
-- 020 — UMINA Plasma Particle Engine
-
-[ ACCESS LEVEL 05 →](Level-5/)
-
----
-
-# `04 // EXPERIMENT DATABASE`
-
-<sub>20 MODULES // 05 LEVELS // ONE EXPERIMENTAL PLATFORM</sub>
+Every experiment is an individual development unit.
 
 | ID | EXPERIMENT | LEVEL |
-|---:|---|---|
-| 01 | Foundation LED Experiment | 01 |
-| 02 | Foundation LED Experiment | 01 |
-| 03 | Foundation LED Experiment | 01 |
-| 04 | Sequential LED Experiment | 02 |
-| 05 | LED Pattern Experiment | 02 |
+|:---:|---|:---:|
+| 01–03 | Foundational LED Experiments | 01 |
+| 04 | Alternate LED Pattern | 02 |
+| 05 | LED Filling Animation | 02 |
 | 06 | Center-Out Animation | 02 |
-| 07 | LED Pattern Experiment | 02 |
+| 07 | Random LED Animation | 02 |
 | 08 | Binary Counter Animation | 02 |
 | 09 | Wave Pattern | 03 |
 | 10 | LED Adjacent Pair Chaser | 03 |
-| 11 | LED Dual-End Runner | 03 |
+| 11 | Dual-End Runner | 03 |
 | 12 | LED Multi-Stage Display | 03 |
 | 13 | LED Four-Way Expansion | 03 |
 | 14 | LED Triple Block Chase | 03 |
@@ -178,16 +241,163 @@ The concluding stage brings together visual communication and programmable illum
 | 16 | LED Bounce Like Ball | 04 |
 | 17 | Two Wave Collision | 04 |
 | 18 | Spark and Change Brightness | 04 |
-| 19 | SOS Emergency Signal | 05 |
+| 19 | SOS | 05 |
 | 20 | UMINA Plasma Particle Engine | 05 |
 
 ---
 
-# `05 // THE SYSTEM ARCHITECTURE`
+# 05 — EXPERIMENT DOCUMENTATION STANDARD
 
-### FROM SOFTWARE INSTRUCTIONS TO PHYSICAL OUTPUT.
+Each experiment is documented as an independent engineering unit.
 
 ```text
-       ┌───────────────────────────┐
-       │       PROGRAM DESIGN      │
-       └
+EXPERIMENT/
+│
+├── Source-Code.ino
+├── README.md
+├── Demo.mp4
+└── Circuit.jpg
+```
+
+| Asset | Purpose |
+|---|---|
+| `.ino` | Complete Arduino implementation |
+| `README.md` | Technical explanation and experiment details |
+| `.mp4` | Recorded hardware demonstration |
+| `.jpg` | Circuit and wiring reference |
+
+This documentation structure keeps the implementation, circuit reference and physical demonstration together.
+
+The intention is to make each experiment understandable and independently reviewable.
+
+---
+
+# 06 — ENGINEERING KNOWLEDGE MAP
+
+The experiments collectively explore the following technical areas.
+
+**DIGITAL ELECTRONICS**
+- Digital output states
+- GPIO behaviour
+- LED interfacing
+- Current-limiting resistors
+
+**EMBEDDED PROGRAMMING**
+- Arduino programming
+- Variables and constants
+- Conditional execution
+- Loops and iterations
+- Timing mechanisms
+
+**CONTROL LOGIC**
+- Sequential execution
+- State transitions
+- Multi-output coordination
+- Pattern generation
+
+**EXPERIMENTAL ENGINEERING**
+- Circuit prototyping
+- Hardware testing
+- Debugging
+- Observation
+- Technical documentation
+
+---
+
+# 07 — DEVELOPMENT METHODOLOGY
+
+Every experiment follows a structured development cycle.
+
+```text
+        CONCEPT
+           │
+           ▼
+        DESIGN
+           │
+           ▼
+      IMPLEMENTATION
+           │
+           ▼
+         TESTING
+           │
+           ▼
+       OBSERVATION
+           │
+           ▼
+       REFINEMENT
+           │
+           ▼
+       DOCUMENTATION
+```
+
+The purpose of this cycle is to connect theoretical understanding with practical hardware behaviour.
+
+Rather than simply collecting Arduino sketches, the project develops an organised collection of experiments with identifiable objectives and supporting demonstrations.
+
+---
+
+# 08 — BEYOND EIGHT LEDs
+
+This platform provides a starting point for further exploration.
+
+Potential future research directions include:
+
+| Direction | Exploration |
+|---|---|
+| Sensor Integration | Input-controlled visual behaviour |
+| Interactive Control | User-selectable patterns |
+| PWM Control | Brightness modulation |
+| Embedded Interfaces | Serial-based interaction |
+| Robotics | Visual status and feedback systems |
+| Automation | Event-driven output control |
+
+These are possible extensions, not completed features of the present implementation.
+
+---
+
+# 09 — PROJECT PHILOSOPHY
+
+> Engineering begins when curiosity becomes experimentation, and experimentation becomes understanding.
+
+The project is built around a simple principle:
+
+**Do not stop at making a circuit work. Understand the system behind its behaviour.**
+
+Each experiment is an opportunity to investigate a new programming concept, observe a physical response, identify limitations and improve the implementation.
+
+The eight LEDs provide the hardware platform.
+
+The experiments provide the engineering journey.
+
+---
+
+# 10 — PROJECT CLOSING STATEMENT
+
+<div align="center">
+
+### 8 OUTPUTS.
+### 20 EXPERIMENTS.
+### 5 DEVELOPMENT LEVELS.
+
+<br/>
+
+**A SMALL HARDWARE PLATFORM.  
+A MUCH BIGGER ENGINEERING PLAYGROUND.**
+
+<br/>
+
+`DESIGN // CODE // BUILD // TEST // REPEAT`
+
+<br/>
+
+**369UNIVERSE**
+
+*Exploring the possibilities of engineering, one experiment at a time.*
+
+</div>
+
+---
+
+<p align="center">
+  <sub>8-LED ADVANCED ENGINEERING LAB | ARDUINO UNO | EMBEDDED SYSTEMS</sub>
+</p>
